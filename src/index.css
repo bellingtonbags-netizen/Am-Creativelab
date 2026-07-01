@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+
+@theme {
+  --font-sans: "Outfit", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-gold-50: #fefdf0;
+  --color-gold-100: #fef9d3;
+  --color-gold-200: #fcf1a1;
+  --color-gold-300: #fae163;
+  --color-gold-400: #f7ca2b;
+  --color-gold-500: #d4af37; /* Primary Brand Gold */
+  --color-gold-600: #b88d1d;
+  --color-gold-700: #936714;
+  --color-gold-800: #775114;
+  --color-gold-900: #644315;
+  --color-gold-950: #3a2208;
+}
+
+/* Custom premium styles */
+html {
+  scroll-behavior: smooth;
+  background-color: #0b0b0c;
+  color: #f4f4f5;
+}
+
+body {
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0b0b0c;
+}
+::-webkit-scrollbar-thumb {
+  background: #27272a;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #3f3f46;
+}
+
